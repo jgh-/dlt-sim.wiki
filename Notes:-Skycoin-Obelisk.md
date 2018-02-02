@@ -1,3 +1,4 @@
+(Whitepaper)[https://github.com/skycoin/whitepapers/blob/master/whitepaper_skycoin_consensus_v01_jsm.pdf]
 
 ### Feb 1, 2018
 

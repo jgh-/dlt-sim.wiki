@@ -42,7 +42,7 @@ _start with indefinite token A_
 
  No. | Action | Signed by |
  --- | --- | --- |
-0 | Create B, Expiry 4 | A |
+0 | Create B (Expiry 4) | A |
 1 | Reveal A | A |
 2 | In 5 from PrevTx, Out 3 to Friend, Out 2 to Me | B |
 3 | Create C, Indefinite | B |

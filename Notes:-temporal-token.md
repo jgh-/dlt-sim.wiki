@@ -42,8 +42,8 @@ _start with indefinite token A_
 
  No. | Action | Signed by |
  --- | --- | --- |
-0 | Create B (Expiry 4) | A |
-1 | Reveal A | A |
-2 | In 5 from PrevTx, Out 3 to Friend, Out 2 to Me | B |
-3 | Create C, Indefinite | B |
-4 | Reveal B | B |
+T+0 | Create B (Expiry T+4) | A |
+T+1 | Reveal A | A |
+T+2 | In 5 from PrevTx, Out 3 to Friend, Out 2 to Me | B |
+T+3 | Create C, Indefinite | B |
+T+4 | Reveal B | B |

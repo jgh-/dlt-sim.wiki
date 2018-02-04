@@ -47,3 +47,5 @@ T+1 | Reveal A | A |
 T+2 | In 5 from PrevTx, Out 3 to Friend, Out 2 to Me | B |
 T+3 | Create C, Indefinite | B |
 T+4 | Reveal B | B |
+
+Therefore this bundle is worth 4.  `max((T+4)-(T+0)-((T+4)-(T+4)), 0) = 4`.  The initial reveal of A is worth 0. `max((T+1)-0 - (INF-(T+1)), 0) = 0`

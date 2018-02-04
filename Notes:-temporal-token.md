@@ -38,7 +38,7 @@ When you burn a token, the time should be measured as `max(reveal_time - issue_t
 So therefore the correct way of bundling a transaction is this:
 
 _start with indefinite token A_
- # | Action | Signed by |
+ No. | Action | Signed by |
  --- | --- | --- |
 0 | Create B, Expiry 4 | A |
 1 | Reveal A | A |

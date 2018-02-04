@@ -34,3 +34,14 @@ _(note: is this a manipulation point? Users could generate tokens early to infla
 When you burn a token, the time should be measured as `max(reveal_time - issue_time - (expiry_time - reveal_time), 0)`. If you use a token that is too far out (farther than the size of your bundle) your bundle will have 0 time afforded to it and will not be worth anything.
 
 - Maybe PoW should be applied to creating tokens that are < indefinite.  More work = more time.  If I only want to create 1 tx I have to do a small amount of work, if I want to create 10 tx I have to do 10x the work.
+
+So therefore the correct way of bundling a transaction is this:
+
+_start with indefinite token A_
+ # | Action | Signed by |
+ --- | --- | --- |
+0 | Create B, Expiry 4 | A |
+1 | Reveal A | A |
+2 | In 5 from PrevTx, Out 3 to Friend, Out 2 to Me | B |
+3 | Create C, Indefinite | B |
+4 | Reveal B | B |

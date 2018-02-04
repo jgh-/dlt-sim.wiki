@@ -25,3 +25,10 @@ ANNOUNCE happy.fun.alias.time
 TOKENS [XmfASdmsdadslFFkfsdlasd,AsdsadkFgjx8232kSdnf]
 ```
 identity is therefore `happy.fun.alias.time@00ed5f1`
+
+
+### Transaction Bundling and time as weight.
+
+_(note: is this a manipulation point? Users could generate tokens early to inflate time.  Perhaps rules surrounding using tokens < UINT{64,128}\_MAX, e.g.)_
+
+When you burn a token, the time should be measured as `max(reveal_time - issue_time - (expiry_time - reveal_time), 0)`. If you use a token that is too far out (farther than the size of your bundle) your bundle will have 0 time afforded to it and will not be worth anything.

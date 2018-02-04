@@ -1,5 +1,5 @@
 Reading on temporal signatures: http://www.cs.ox.ac.uk/files/9435/tempsig.pdf
-
+IOTA DoS attack: https://www.reddit.com/r/Iota/comments/73zyzj/how_does_iota_protect_against_a_dos_attack_that/dteb7tj/
 
 Hypothesis: Temporal signatures + directed acyclic graph can lead to improved split resistance, increased transaction throughput, and increased user friendliness.
 

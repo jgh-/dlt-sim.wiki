@@ -42,10 +42,9 @@ _start with indefinite token A_
 
  No. | Action | Signed by |
  --- | --- | --- |
-T+0 | Create B (Expiry T+4) | A |
-T+1 | Reveal A | A |
-T+2 | In 5 from PrevTx, Out 3 to Friend, Out 2 to Me | B |
-T+3 | Create C, Indefinite | B |
-T+4 | Reveal B | B |
+T+0 | Create B (Expiry T+3), Reveal A | A |
+T+1 | In 5 from PrevTx, Out 3 to Friend, Out 2 to Me | B |
+T+2 | Create C, Indefinite | B |
+T+3 | Reveal B | B |
 
-Therefore this bundle is worth 4.  `max((T+4)-(T+0)-((T+4)-(T+4)), 0) = 4`.  The initial reveal of A is worth 0. `max((T+1)-0 - (INF-(T+1)), 0) = 0`
+Therefore this bundle is worth 4.  `max((T+3)-(T+0)-((T+3)-(T+3)), 0) = 4`.  The initial reveal of A is worth 0. `max((T+0)-t' - (INF-(T+0)), 0) = 0` _t'_ represents time point where token A was created

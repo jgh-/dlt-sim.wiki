@@ -1,0 +1,27 @@
+Reading on temporal signatures: http://www.cs.ox.ac.uk/files/9435/tempsig.pdf
+
+
+Hypothesis: Temporal signatures + directed acyclic graph can lead to improved split resistance, increased transaction throughput, and increased user friendliness.
+
+System outline:
+
+
+tl;dr create a bunch of tokens in a block that are hashes for future use hash(k, A, t) where _k_ is a random large number, _A_ is your public key, and _t_  is the future time when key _k_ will be revealed.  Signature is created via hash(k, A, X) where _X_ is data to be signed.  After _t_, _A_ creates a block revealing _k_.  In order to create more tokens, _A_ must create a block using an unexpired token.
+
+
+- Alice joins the network and announces her presence via a transaction with her _identity_ and at least one hash of a key with a far-off time. (key X)
+- Before transacting, Alice must wait for some amount of _time_ to build up on top of her presence announcement to ensure her presence is verified and that there are no _identity_ collisions
+- At some point in the future, Alice creates a transaction signed with key X creating key Y that times out in n transactions. 
+- Alice then creates n-1 transactions all created along the same trunk, so she knows they're all monotonic and atomic. (aka a 'bundle' in IOTA terminology)
+- Finally Alice creates an nth transaction along the same trunk revealing key Y and creating key Z with a far-off time that she will use for the next set of transactions.
+
+identity format: [alias@first-x-of-transaction-hash]
+
+The rationale for adding the sha shortcode is to make unicode homograph attacks more difficult.  The `alias` in identity _must still be unique_.  If two of the same alias are created at approximately the same time, the winner shall be the one with the most accumulated time due to tip selection. When branches containing the conflicting announcements merge, nodes will select the one with more time accumulated.  In the event of a tie, the sort of the hash (operator `<`) shall be used.
+
+eg.
+```
+ANNOUNCE happy.fun.alias.time
+TOKENS [XmfASdmsdadslFFkfsdlasd,AsdsadkFgjx8232kSdnf]
+```
+identity is therefore `happy.fun.alias.time@00ed5f1`

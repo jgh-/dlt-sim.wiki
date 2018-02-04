@@ -6,7 +6,7 @@ Hypothesis: Temporal signatures + directed acyclic graph can lead to improved sp
 System outline:
 
 
-tl;dr create a bunch of tokens in a block that are hashes for future use hash(k, A, t) where _k_ is a random large number, _A_ is your public key, and _t_  is the future time when key _k_ will be revealed.  Signature is created via hash(k, A, X) where _X_ is data to be signed.  After _t_, _A_ creates a block revealing _k_.  In order to create more tokens, _A_ must create a block using an unexpired token.
+tl;dr create a bunch of tokens in a block that are hashes for future use hash(k, A, t) where _k_ is a random large number, _A_ is your public identity, and _t_  is the future time when key _k_ will be revealed.  Signature is created via hash(k, A, X) where _X_ is data to be signed.  After _t_, _A_ creates a block revealing _k_.  In order to create more tokens, _A_ must create a block using an unexpired token.
 
 
 - Alice joins the network and announces her presence via a transaction with her _identity_ and at least one hash of a key with a far-off time. (key X)

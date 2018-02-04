@@ -31,7 +31,7 @@ identity is therefore `happy.fun.alias.time@00ed5f1`
 
 _(note: is this a manipulation point? Users could generate tokens early to inflate time.  Perhaps rules surrounding using tokens < UINT{64,128}\_MAX, e.g. tokens < indefinite must be created & used in consecutive transactions until they are revealed)_
 
-When you burn a token, the time should be measured as `max(reveal_time - issue_time - (expiry_time - reveal_time), 0)`. If you use a token that is too far out (farther than the size of your bundle) your bundle will have 0 time afforded to it and will not be worth anything.
+When you burn a token, the time should be measured as `max(reveal_time - issue_time - (expiry_time - reveal_time), 0)`. If you use a token that is too far out (farther than the size of your bundle) your bundle will have 0 time afforded to it and will not be worth anything.  _note: need to think about this a bit more, if reveal\_time > expiry\_time it would mess up the calculation._
 
 - Maybe PoW should be applied to creating tokens that are < indefinite.  More work = more time.  If I only want to create 1 tx I have to do a small amount of work, if I want to create 10 tx I have to do 10x the work.
 

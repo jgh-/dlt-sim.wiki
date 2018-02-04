@@ -47,4 +47,4 @@ T+1 | In 5 from PrevTx, Out 3 to Friend, Out 2 to Me | B |
 T+2 | Create C, Indefinite | B |
 T+3 | Reveal B | B |
 
-Therefore this bundle is worth 4.  `max((T+3)-(T+0)-((T+3)-(T+3)), 0) = 4`.  The initial reveal of A is worth 0. `max((T+0)-t' - (INF-(T+0)), 0) = 0` _t'_ represents time point where token A was created
+Therefore this bundle is worth 3.  `max((T+3)-(T+0)-((T+3)-(T+3)), 0) = 3`.  The initial reveal of A is worth 0. `max((T+0)-t' - (INF-(T+0)), 0) = 0` _t'_ represents time point where token A was created

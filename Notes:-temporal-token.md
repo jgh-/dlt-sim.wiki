@@ -49,4 +49,4 @@ T+2 | Create C, Indefinite | B |
 T+3 | Reveal A | B |
 T+4 | Reveal B | B |
 
-Therefore this bundle is worth 3.  `max((T+3)-(T+0)-((T+3)-(T+3)), 0) = 3`.  The initial reveal of A is worth 0. `max((T+0)-t' - (INF-(T+0)), 0) = 0` _t'_ represents time point where token A was created
+Therefore this bundle is worth 3.  `max((T+4)-(T+0)-((T+4)-(T+4)), 0) = 4`.  The initial reveal of A is worth 0. `max((T+3)-t' - (INF-(T+3)), 0) = 0` _t'_ represents time point where token A was created

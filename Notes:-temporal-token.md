@@ -50,3 +50,9 @@ T+3 | Reveal A | B |
 T+4 | Reveal B | B |
 
 Therefore this bundle is worth 3.  `max((T+4)-(T+0)-((T+4)-(T+4)), 0) = 4`.  The initial reveal of A is worth 0. `max((T+3)-t' - (INF-(T+3)), 0) = 0` _t'_ represents time point where token A was created
+
+### Problems to resolve
+- fraud impersonation attack by duplicating transactions once keys are revealed.
+    - This may only be an issue if keys are revealed at the same time as transactions are created.  If keys are revealed several seconds or a minute or so later it may not be a problem. Needs experimentation.
+
+- snapshots of the ledger may be more difficult with the token system.  It may not matter though. needs more thought.
